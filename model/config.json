@@ -1,0 +1,25 @@
+{
+ "encoder": "intfloat/multilingual-e5-base",
+ "prefix": "query: ",
+ "pooling": "mean",
+ "max_len": 320,
+ "kind": "lr",
+ "dim": 768,
+ "classes": [
+  "sad",
+  "happy",
+  "disgust",
+  "surprise",
+  "fear",
+  "anger",
+  "contempt",
+  "sarcastic",
+  "neutral",
+  "excited",
+  "sympathetic",
+  "hopeful"
+ ],
+ "trained_loss": "ce",
+ "heldout_macro_f1": 0.183,
+ "heldout_uar": 0.212
+}
